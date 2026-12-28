@@ -109,15 +109,27 @@ function Footer() {
       <div className="footer-bottom">
         <div className="footer-bottom-inner">
           <span>© 2026 Ruby Tech LLC. All rights reserved.
-          <a
+           <a
         href="https://rainsoftglobal.com/"
-        className="footer-powered"
         target="_blank"
         rel="noopener noreferrer"
         title="Powered by RainsoftGlobal"
+        style={{
+          display: "inline-flex",
+          alignItems: "center",
+          gap: "5px",
+          marginLeft: "10px",
+          color: "inherit",
+          fontSize: "inherit",
+          textDecoration: "none",
+          transition: "all 0.3s ease",
+          whiteSpace: "nowrap"
+        }}
+        onMouseEnter={(e) => e.currentTarget.style.color = "#ffffff"}
+        onMouseLeave={(e) => e.currentTarget.style.color = "inherit"}
       >
-        <i className="fas fa-globe"></i>
-        Powered by <strong>RainsoftGlobal</strong>
+        <i className="fas fa-globe" style={{ fontSize: "13px" }}></i>
+        Powered by <strong style={{ fontWeight: 750 }}>RainsoftGlobal</strong>
       </a>
           </span>
           <span className="footer-bottom-tag">Built with purpose.</span>
