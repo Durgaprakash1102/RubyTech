@@ -1043,4 +1043,27 @@
   .footer-btn-icon::before {
     display: none !important;
   }
+   .footer-powered {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-left: 10px;
+  color: inherit;
+  font-size: inherit;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.footer-powered i {
+  font-size: 13px;
+}
+
+.footer-powered strong {
+  font-weight: 750;
+}
+
+.footer-powered:hover {
+  color: #ffffff;
+  opacity: 0.8;
+}
 }
